@@ -1,0 +1,44 @@
+[
+  {
+    "Model": "Seasonal Naive",
+    "Training setup": "Baseline",
+    "MAE": 12.693,
+    "RMSE": 15.108,
+    "sMAPE": "34.02%"
+  },
+  {
+    "Model": "SARIMAX",
+    "Training setup": "Statistical",
+    "MAE": 6.434,
+    "RMSE": 7.345,
+    "sMAPE": "19.17%"
+  },
+  {
+    "Model": "LSTM",
+    "Training setup": "From scratch",
+    "MAE": 7.869,
+    "RMSE": 9.042,
+    "sMAPE": "25.49%"
+  },
+  {
+    "Model": "TFT",
+    "Training setup": "From scratch",
+    "MAE": 7.111,
+    "RMSE": 8.273,
+    "sMAPE": "23.12%"
+  },
+  {
+    "Model": "PatchTST",
+    "Training setup": "From scratch",
+    "MAE": 7.446,
+    "RMSE": 8.598,
+    "sMAPE": "21.79%"
+  },
+  {
+    "Model": "N-HiTS",
+    "Training setup": "From scratch",
+    "MAE": 7.761,
+    "RMSE": 8.912,
+    "sMAPE": "22.43%"
+  }
+]
