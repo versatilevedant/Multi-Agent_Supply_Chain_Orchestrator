@@ -5,6 +5,9 @@
   "main": "index.js",
 
   "scripts": {
+    "start": "node server.js",
+    "benchmark": "node benchmark_harness.js",
+    "benchmark:agents": "node agent_response_time_benchmark.js",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
